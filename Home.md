@@ -22,9 +22,34 @@ We are using Ubuntu 20.04 LTS operating System for this purpose, in order to sta
 
 Configure BIND 9
 
-Update the configuration files to connect to the External DNS providers (We are using cloudfare IP to resolve externally)
+Update the configuration files to connect to the External DNS providers (We are using cloud-fare IP to resolve externally)
 
 ....... 1.1.1.1
+
+# Test resolution locally
+
+Run below command to test the resolution locally
+
+Enable Logging in BIND 9
+
+Configure Log rotation
+
+Load Balancer preparation:
+Install nginx and keepalived pakcages
+apt install nginx keepalive
+
+Configuraiton of nginx Load Balancer
+
+vi /etc/nginx/conf/nginx.conf
+vi /etc/keepalived.conf
+
+Enable Virtual IP
+
+Test Load Balancer
+shutdown keepalived 
+
+
+
 
 
  
