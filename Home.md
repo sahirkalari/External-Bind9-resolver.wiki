@@ -48,6 +48,15 @@ Enable Virtual IP
 Test Load Balancer
 shutdown keepalived 
 
+DNS Logging
+
+We need to keep logrotation enabled to keep the necessary logs at certain amount of size and cleanup periodically. 
+/etc/logrotate.d/dns.conf
+
+Add this in cronjob to periodically restart services and enable log management efficiently. 
+
+crontab -e
+
 
 
 
